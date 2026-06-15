@@ -1,5 +1,6 @@
 import React from 'react';
 import { Card, Col, Icon, Row, Tag } from 'antd';
+// eslint-disable-next-line import/extensions
 import PageHeaderWrapper from '@/components/PageHeaderWrapper';
 
 import styles from './WorldCup.less';
@@ -193,8 +194,7 @@ const TeamCard = ({ team, align }) => (
         积分
       </span>
       <span>
-        <strong>{team.wins}</strong>
-        胜
+        <strong>{team.wins}</strong>胜
       </span>
       <span>
         <strong>{team.goals}</strong>
@@ -243,7 +243,11 @@ const BracketSide = ({ side }) => {
       </Row>
       <div className={`${styles.finalist} ${reverse ? styles.finalistRight : ''}`}>
         <Icon type={reverse ? 'arrow-left' : 'arrow-right'} />
-        <span className={styles.finalistFlag} role="img" aria-label={`${side.finalist.country} 国旗`}>
+        <span
+          className={styles.finalistFlag}
+          role="img"
+          aria-label={`${side.finalist.country} 国旗`}
+        >
           {side.finalist.flag}
         </span>
         <strong>{side.finalist.country}</strong>
@@ -285,14 +289,24 @@ const WorldCup = () => (
         </Col>
         <Col xl={4} lg={24} md={24} sm={24} xs={24}>
           <Card bordered={false} className={styles.championCard}>
-            <div className={styles.trophy} role="img" aria-label="冠军奖杯">
+            <span className={styles.trophy} role="img" aria-label="冠军奖杯">
               🏆
-            </div>
+            </span>
             <div className={styles.championTitle}>决赛中心</div>
             <div className={styles.championMatch}>
-              <span>🇧🇷 巴西</span>
+              <span>
+                <span role="img" aria-label="巴西国旗">
+                  🇧🇷
+                </span>
+                巴西
+              </span>
               <Icon type="swap" />
-              <span>🇫🇷 法国</span>
+              <span>
+                <span role="img" aria-label="法国国旗">
+                  🇫🇷
+                </span>
+                法国
+              </span>
             </div>
             <p>左右半区胜者在此汇合，便于对比两条晋级路径的积分和进球表现。</p>
           </Card>
