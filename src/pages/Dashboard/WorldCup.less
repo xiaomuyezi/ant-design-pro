@@ -1,0 +1,368 @@
+@import '~antd/lib/style/themes/default.less';
+
+.worldCup {
+  .summaryRow {
+    margin-bottom: 24px;
+  }
+}
+
+.summaryItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  span {
+    color: @text-color-secondary;
+  }
+
+  strong {
+    color: @heading-color;
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  small {
+    margin-left: 4px;
+    color: @text-color-secondary;
+    font-weight: normal;
+    font-size: 14px;
+  }
+}
+
+.sideCard,
+.championCard {
+  height: 100%;
+  margin-bottom: 24px;
+}
+
+.sideSubtitle {
+  margin-bottom: 16px;
+  color: @text-color-secondary;
+}
+
+.teams {
+  position: relative;
+
+  &::after {
+    position: absolute;
+    top: 32px;
+    right: -8px;
+    bottom: 32px;
+    width: 1px;
+    background: @border-color-split;
+    content: '';
+  }
+}
+
+.teamCard {
+  position: relative;
+  margin-bottom: 16px;
+  padding: 16px;
+  background: #fff;
+  border: 1px solid @border-color-split;
+  border-radius: @border-radius-base;
+  box-shadow: @box-shadow-base;
+
+  &::after {
+    position: absolute;
+    top: 50%;
+    right: -17px;
+    width: 16px;
+    height: 1px;
+    background: @primary-color;
+    content: '';
+  }
+}
+
+.teamCardRight {
+  text-align: right;
+
+  &::after {
+    right: auto;
+    left: -17px;
+  }
+
+  .teamHeader {
+    flex-direction: row-reverse;
+  }
+
+  .flag {
+    margin-right: 0;
+    margin-left: 12px;
+  }
+
+  .stats {
+    justify-content: flex-end;
+  }
+}
+
+.teamHeader {
+  display: flex;
+  align-items: center;
+}
+
+.flag {
+  margin-right: 12px;
+  font-size: 34px;
+  line-height: 1;
+}
+
+.teamTitle {
+  flex: 1;
+  min-width: 0;
+}
+
+.country {
+  margin-right: 8px;
+  color: @heading-color;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.seed {
+  display: block;
+  margin-top: 4px;
+  color: @text-color-secondary;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 12px;
+  color: @text-color-secondary;
+
+  span {
+    margin-right: 16px;
+    margin-bottom: 4px;
+    white-space: nowrap;
+  }
+
+  strong {
+    margin-right: 4px;
+    color: @primary-color;
+    font-size: 16px;
+  }
+}
+
+.nextStep {
+  margin-top: 8px;
+  color: @text-color;
+  font-size: 12px;
+}
+
+.rounds {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100%;
+}
+
+.roundCard {
+  position: relative;
+  margin-bottom: 18px;
+  padding: 14px;
+  background: @background-color-light;
+  border: 1px dashed @primary-3;
+  border-radius: @border-radius-base;
+
+  &::before {
+    position: absolute;
+    top: 50%;
+    left: -17px;
+    width: 16px;
+    height: 1px;
+    background: @primary-color;
+    content: '';
+  }
+}
+
+.roundCardReverse {
+  text-align: right;
+
+  &::before {
+    right: -17px;
+    left: auto;
+  }
+}
+
+.roundTitle {
+  margin-bottom: 8px;
+  color: @heading-color;
+  font-weight: 600;
+}
+
+.fixture {
+  color: @text-color-secondary;
+  line-height: 22px;
+}
+
+.reverseRow {
+  flex-direction: row-reverse;
+
+  .teams::after {
+    right: auto;
+    left: -8px;
+  }
+}
+
+.finalist {
+  display: flex;
+  align-items: center;
+  margin-top: 8px;
+  padding: 12px 16px;
+  color: @text-color;
+  background: fade(@primary-color, 6%);
+  border-radius: @border-radius-base;
+
+  i {
+    margin-right: 8px;
+    color: @primary-color;
+  }
+
+  strong {
+    margin: 0 8px;
+    color: @heading-color;
+  }
+
+  small {
+    margin-left: auto;
+    color: @text-color-secondary;
+  }
+}
+
+.finalistRight {
+  flex-direction: row-reverse;
+
+  i {
+    margin-right: 0;
+    margin-left: 8px;
+  }
+
+  small {
+    margin-right: auto;
+    margin-left: 0;
+  }
+}
+
+.finalistFlag {
+  font-size: 20px;
+}
+
+.championCard {
+  text-align: center;
+
+  :global {
+    .ant-card-body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-height: 100%;
+    }
+  }
+
+  p {
+    margin-top: 16px;
+    margin-bottom: 0;
+    color: @text-color-secondary;
+    line-height: 24px;
+  }
+}
+
+.trophy {
+  font-size: 58px;
+  line-height: 1;
+}
+
+.championTitle {
+  margin-top: 12px;
+  color: @heading-color;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.championMatch {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 16px;
+  padding: 12px;
+  color: @heading-color;
+  background: @background-color-light;
+  border-radius: @border-radius-base;
+
+  i {
+    margin: 0 10px;
+    color: @primary-color;
+  }
+
+  span {
+    white-space: nowrap;
+  }
+}
+
+@media screen and (max-width: @screen-lg) {
+  .teamCardRight {
+    text-align: left;
+
+    .teamHeader {
+      flex-direction: row;
+    }
+
+    .flag {
+      margin-right: 12px;
+      margin-left: 0;
+    }
+
+    .stats {
+      justify-content: flex-start;
+    }
+  }
+
+  .roundCardReverse {
+    text-align: left;
+  }
+
+  .finalist,
+  .finalistRight {
+    flex-direction: row;
+
+    small {
+      margin-right: 0;
+      margin-left: auto;
+    }
+  }
+}
+
+@media screen and (max-width: @screen-md) {
+  .teams::after,
+  .teamCard::after,
+  .roundCard::before {
+    display: none;
+  }
+
+  .rounds {
+    margin-top: 8px;
+  }
+
+  .summaryItem {
+    margin-bottom: 16px;
+  }
+}
+
+@media screen and (max-width: @screen-sm) {
+  .finalist,
+  .finalistRight,
+  .championMatch {
+    flex-direction: column;
+    align-items: flex-start;
+
+    i {
+      margin: 8px 0;
+    }
+
+    small {
+      margin-top: 8px;
+      margin-left: 0;
+    }
+  }
+}

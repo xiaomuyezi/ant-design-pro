@@ -7,6 +7,7 @@ export default {
   'menu.dashboard.analysis': 'Análise',
   'menu.dashboard.monitor': 'Monitor',
   'menu.dashboard.workplace': 'Ambiente de Trabalho',
+  'menu.dashboard.worldcup': 'Chave da Copa',
   'menu.form': 'Formulário',
   'menu.form.basicform': 'Formulário Básico',
   'menu.form.stepform': 'Formulário Assistido',
