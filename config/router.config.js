@@ -45,6 +45,11 @@ export default [
             name: 'workplace',
             component: './Dashboard/Workplace',
           },
+          {
+            path: '/dashboard/world-cup',
+            name: 'worldcup',
+            component: './Dashboard/WorldCup',
+          },
         ],
       },
       // forms

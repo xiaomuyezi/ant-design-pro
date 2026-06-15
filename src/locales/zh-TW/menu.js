@@ -7,6 +7,7 @@ export default {
   'menu.dashboard.analysis': '分析頁',
   'menu.dashboard.monitor': '監控頁',
   'menu.dashboard.workplace': '工作臺',
+  'menu.dashboard.worldcup': '晉級流程圖',
   'menu.form': '表單頁',
   'menu.form.basicform': '基礎表單',
   'menu.form.stepform': '分步表單',
